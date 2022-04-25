@@ -10,6 +10,33 @@ _La implementación se realizó en un punto donde el front end estaba bastante a
 * API con base de datos diseñada e implementada con seguridad en los endpoint.
 Siendo la ultima la que se detalla en esta wiki de este repositorio y la que se va a implementar en el proyecto del portfolio.
 
+### Implementación
+El front-end de nuestro portfolio se separo en 4 cuatro parte que son Usuario(datos personales), Educación,Experiencias, Skilles(Idioma y lenguajes o software ) por lo tanto se decidio realizar esta misma division en el back-end. Por lo tanto se  explicara la metodologia de la parte de  **Educación** , ya que el resto se utilizo la misma implementacion.
+
+### Educación
+Nuestro Fron-end maneja la informacion en formato JSON y los campos que necesitan se citan en el siguiente ejemplo:
+`"Educacion": [
+    {
+      "id": "0",
+      "Institucion": "Escuela de Comercio N°19",
+      "Titulo": "Bachiller, Ciencias Naturales",
+      "FechaIni": 2003,
+      "FechaFin": 2009,
+      "Estado": "Graduado",
+      "UriImg": "url drive con acceso publico"
+    },
+{
+.
+.
+.
+},
+.
+.
+.
+]
+
+ `
+
  
 
 
