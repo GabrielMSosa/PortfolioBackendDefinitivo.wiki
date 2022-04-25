@@ -36,6 +36,7 @@ Nuestro Fron-end maneja la informacion en formato JSON y los campos que necesita
 
     },
 
+
 {
 
 .
@@ -55,7 +56,8 @@ Nuestro Fron-end maneja la informacion en formato JSON y los campos que necesita
 ]
 
 
- `
+ 
+`
 
  
 
