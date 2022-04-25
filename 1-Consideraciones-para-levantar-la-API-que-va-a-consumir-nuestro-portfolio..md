@@ -17,26 +17,38 @@ Ademas de estas dependencias debemos agregar 2 mas para poder implementar la seg
 Estas dependencias ya estan agregadas en el POM. Que se definen a continuación.
 
 ` <dependency>
+
 	  <groupId>io.jsonwebtoken</groupId>
+
 	  <artifactId>jjwt</artifactId>
+
 	  <version>0.9.1</version>
+
 	 </dependency>
+
 	 <dependency>
+
 	  <groupId>javax.xml.bind</groupId>
+
 	  <artifactId>jaxb-api</artifactId>
+
 	  <version>2.3.0</version>
-	 </dependency>`
+
+	 </dependency>
+`
+
 
 
 ## ¿Comó poner en marcha la API?.
 _Para poner en funcionamiento se va a tener que tener en cuenta ciertas consideraciones, que se detallaran a continuación._
 
 1. Levantar el servidor en MySQL con el nombre de la base de datos que podemos definirla o usar la que explicaremos a conitinuación.
-El directorio en nuestro proyecto es en Other Source ->src/main/resources ->default package -> application.properties, en la linea 10 `spring.datasource.url=jdbc:mysql://localhost:3306/portfoliosqljwtjpa`. Si creamos nuestra DB con el nombre _portfoliosqljwtjpa_ no debemos modificar nada.
+El archivo que vamos a modificar en nuestro proyecto es en Other Source ->src/main/resources ->default package -> application.properties, en la linea 10 `spring.datasource.url=jdbc:mysql://localhost:3306/portfoliosqljwtjpa`. Si creamos nuestra DB con el nombre _portfoliosqljwtjpa_ no debemos modificar nada en caso contrario debemos sustituirla.
 2. La base de datos debe estar vacía y se va a crear sola la tabla según el repositorio que se hizo en el [modulo 4](https://github.com/GabrielMSosa/modulo4SQL) que se puede observar en el EDR. Esto hacemos con las anotaciones @oneToOne u @oneToMany
 3. Si todo va bien se debería verse como en la figura de abajo. Donde la región verde corresponde a la propia compilación y la azul son impresiones de puntos de prueba en la API tras las consultas hechas por .
 <img width="980" alt="image" src="https://user-images.githubusercontent.com/86896491/165020072-64545ac0-387b-4537-b59e-1af4729c52ee.png">
  
+
 
 
 
