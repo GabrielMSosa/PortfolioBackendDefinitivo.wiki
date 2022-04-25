@@ -15,25 +15,45 @@ El front-end de nuestro portfolio se separo en 4 cuatro parte que son Usuario(da
 
 ### Educación
 Nuestro Fron-end maneja la informacion en formato JSON y los campos que necesitan se citan en el siguiente ejemplo:
-`"Educacion": [
+`"Educacion":
+ [
+
     {
+
       "id": "0",
+
       "Institucion": "Escuela de Comercio N°19",
+
       "Titulo": "Bachiller, Ciencias Naturales",
+
       "FechaIni": 2003,
+
       "FechaFin": 2009,
+
       "Estado": "Graduado",
+
       "UriImg": "url drive con acceso publico"
+
     },
+
 {
+
 .
+
 .
+
 .
+
 },
+
 .
+
 .
+
 .
+
 ]
+
 
  `
 
