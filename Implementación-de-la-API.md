@@ -41,6 +41,10 @@ Nuestro Fron-end maneja la informacion en formato JSON y los campos que necesita
 },...
 ]`
 
+Por lo tanto nuestra API manejara como dato tanto para los request para los response este formato de dato.
+
+En nuestro proyecto para la Experiencia tendremos los paquetes de model, Repository, service y controller; ademas de nuestra clase DTO. Así como lo tiene Experiencia lo tendra el resto de las partes que serian educacion, usuario y skilles mencionados anteriormente.
+
  
 
 
