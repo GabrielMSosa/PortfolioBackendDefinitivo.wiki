@@ -7,7 +7,7 @@ java 17.0.2 2022-01-18 LTS
 Java(TM) SE Runtime Environment (build 17.0.2+8-LTS-86)
 Java HotSpot(TM) 64-Bit Server VM (build 17.0.2+8-LTS-86, mixed mode, sharing)
 * Netbeans 13.
-* **SI  o SI **Clonar repositorio **Clever 1** 
+* _Si o Si_ clonar repositorio **Clever 1** 
 
 ## ¿Qué dependencias vamos a utilizar?
 Vamos a utilizar las dependencias que se muestran en la siguiente figura.
