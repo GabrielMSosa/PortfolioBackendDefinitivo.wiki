@@ -30,3 +30,6 @@ Primeramente si hacemos por postman debemos hacer el login como se muestra a con
 Una vez obtenido el token procedemos a agregarlo al header del post que se muestra a continuacion, debemos poner de Key **Authorization** y en value el token que obtuvimos de la imagen anterior.
 
 <img width="644" alt="image" src="https://user-images.githubusercontent.com/86896491/166299621-7802de1f-cdec-4552-bf4f-0a3ff37837be.png">
+<img width="938" alt="image" src="https://user-images.githubusercontent.com/86896491/166300736-a539f093-095e-45d7-8fa7-b3293a14f21f.png">
+
+Una vez hecho esto ya podemos seguir trabajando desde el Front en Angular.
