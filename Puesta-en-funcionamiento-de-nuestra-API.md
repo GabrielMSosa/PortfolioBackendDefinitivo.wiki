@@ -19,3 +19,14 @@ POST:al endpoint `http://localhost:8080/user/saveUser` con el siguiente JSON de 
 <img width="938" alt="image" src="https://user-images.githubusercontent.com/86896491/166196940-dee7808c-2d7c-4acb-851d-e6c673e0f99e.png">
 
 Lo importante es recordar el username y password ya que nuestro front-end lo va a solicitar.
+Tambien lo podemos hacer desde el collection JWTImplementacion que adjuntamos en el siguiente  [repositorio](https://github.com/GabrielMSosa/CollectionPOstman). Una vez Hecho el registro procedemos como se explica a continuación.
+
+
+### POST a Usuario
+_Como se menciona en los apartados anteriores debemos inicializar el portfolio no solo con el login del usuario si no tambien el sector de datos personales que la denominamos **Usuario**, ¿Por qué?. Esto es por el propio diseño, ya que nuestra tabla en la Base de datos (tabla Usuario) es el pivot, Si o Si debe existir el campo de la Primary Key de esta tabla porque el resto de nuestro datos depende de que esto exista, y como nuestra API consume los datos especificados por el Front debemos inicializarla con el post que se indica a continuacion._
+
+Primeramente si hacemos por postman debemos hacer el login como se muestra a continuacion:
+<img width="942" alt="image" src="https://user-images.githubusercontent.com/86896491/166300341-a6e35192-c3d1-4155-aa1e-36882b64d2e4.png">
+Una vez obtenido el token procedemos a agregarlo al header del post que se muestra a continuacion, debemos poner de Key **Authorization** y en value el token que obtuvimos de la imagen anterior.
+
+<img width="644" alt="image" src="https://user-images.githubusercontent.com/86896491/166299621-7802de1f-cdec-4552-bf4f-0a3ff37837be.png">
