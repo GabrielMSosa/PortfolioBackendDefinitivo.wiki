@@ -15,32 +15,20 @@ El front-end de nuestro portfolio se separo en 4 cuatro parte que son Usuario(da
 
 ### Educación
 Nuestro Front-end maneja la informacion en formato JSON y los campos que necesitan se citan en el siguiente ejemplo:
-`"Educacion":
- [
-
-    {
-
-      "id": "0",
-
-      "Institucion": "Escuela de Comercio N°19",
-
-      "Titulo": "Bachiller, Ciencias Naturales",
-
-      "FechaIni": 2003,
-
-      "FechaFin": 2009,
-
-      "Estado": "Graduado",
-
-      "UriImg": "url drive con acceso publico"
-
-    },
-
-
+```"Educacion":
+ [  {
+   "id": "0",
+   "Institucion": "Escuela de Comercio N°19",
+   "Titulo": "Bachiller, Ciencias Naturales",
+   "FechaIni": 2003,
+   "FechaFin": 2009,
+   "Estado": "Graduado",
+   "UriImg": "url drive con acceso publico"
+ },
 {..
 },...
-]`
-
+]
+```
 Por lo tanto nuestra API manejara como dato tanto para los request para los response este formato de dato.
 
 En nuestro proyecto para la Educación tendremos los paquetes de model, Repository, service y controller; ademas de nuestra clase DTO. Así como lo tiene Educación lo tendra el resto de las partes que serian experiencia, usuario y skilles mencionados anteriormente.
