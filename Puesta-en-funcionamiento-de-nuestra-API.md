@@ -37,7 +37,7 @@ Una vez obtenido el token procedemos a agregarlo al header del post que se muest
 
 Para levantar la API en heroku se requiere modificar el POM, en este repositorio ya esta agregado los plugins necesarios.
 
-_**Muy importante es una ves que creamos nuestra API en heroku es configurar el time out desde el siguiente link https://tools.heroku.support/limits/boot_timeout , y para este caso se hacia deploy con el siguiente comando heroku deploy:jar target/portfoliojwtandjpa-0.0.1-SNAPSHOT.jar --app dry-escarpment-76622**_
+_**Muy importante es una ves que creamos nuestra API en heroku es configurar el time out desde el siguiente link https://tools.heroku.support/limits/boot_timeout , esto se debe hacer antes de hacer el deploy. Para este caso se hacia deploy con el siguiente comando heroku deploy:jar target/portfoliojwtandjpa-0.0.1-SNAPSHOT.jar --app dry-escarpment-76622**_
 
 
 
