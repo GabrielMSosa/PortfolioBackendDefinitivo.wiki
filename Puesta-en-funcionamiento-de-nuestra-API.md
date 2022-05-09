@@ -37,8 +37,20 @@ Una vez obtenido el token procedemos a agregarlo al header del post que se muest
 
 Para levantar la API en heroku se requiere modificar el POM, en este repositorio ya esta agregado los plugins necesarios.
 
-_**Muy importante es una ves que creamos nuestra API en heroku es configurar el time out desde el siguiente link https://tools.heroku.support/limits/boot_timeout , esto se debe hacer antes de hacer el deploy. Para este caso se hacia deploy con el siguiente comando heroku deploy:jar target/portfoliojwtandjpa-0.0.1-SNAPSHOT.jar --app dry-escarpment-76622**_
+_**Muy importante es una ves que creamos nuestra API en heroku es configurar el time out desde el siguiente link https://tools.heroku.support/limits/boot_timeout , esto se debe hacer antes de hacer el deploy. Para este caso se hacia deploy con el siguiente comando heroku `deploy:jar target/portfoliojwtandjpa-0.0.1-SNAPSHOT.jar --app dry-escarpment-76622` .**_
 
+### Heroku y Host de Angular en Firebase
+
+Para poder implementar la API para que pueda ser accedido de nuestro front de firebase debemos ir los paquetes de controller y agregar la URL de nuestro host del fron en las lineas de CORS en cada end point, es decir :
+```   @CrossOrigin(origins = "https://portfolio2-a6e86.web.app/")
+    @PostMapping("/experiencias")
+    public void CargarValor (@RequestBody ExpeDTO dato){
+        System.out.println("post exper");
+    servi.crearItem(dato);
+        
+    }```
+
+en la primer linea donde dice origins= agregar el link que no genera firebase para levantar el host para este caso es https://portfolio2-a6e86.web.app/.
 
 
 Una vez hecho esto ya podemos seguir trabajando desde el Front en Angular.
