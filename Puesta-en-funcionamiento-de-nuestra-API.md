@@ -42,13 +42,18 @@ _**Muy importante es una ves que creamos nuestra API en heroku es configurar el 
 ### Heroku y Host de Angular en Firebase
 
 Para poder implementar la API para que pueda ser accedido de nuestro front de firebase debemos ir los paquetes de controller y agregar la URL de nuestro host del fron en las lineas de CORS en cada end point, es decir :
-```   @CrossOrigin(origins = "https://portfolio2-a6e86.web.app/")
+
+
+```
+   @CrossOrigin(origins = "https://portfolio2-a6e86.web.app/")
     @PostMapping("/experiencias")
     public void CargarValor (@RequestBody ExpeDTO dato){
         System.out.println("post exper");
     servi.crearItem(dato);
         
-    }```
+    }
+
+```
 
 en la primer linea donde dice origins= agregar el link que no genera firebase para levantar el host para este caso es https://portfolio2-a6e86.web.app/.
 
