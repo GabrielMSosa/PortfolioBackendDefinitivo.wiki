@@ -15,6 +15,7 @@ POST:al endpoint `http://localhost:8080/user/saveUser` con el siguiente JSON de 
 }
 ```
 
+
  Se representa otro ejemplo en al figura de abajo.
 <img width="938" alt="image" src="https://user-images.githubusercontent.com/86896491/166196940-dee7808c-2d7c-4acb-851d-e6c673e0f99e.png">
 
@@ -31,5 +32,11 @@ Una vez obtenido el token procedemos a agregarlo al header del post que se muest
 
 <img width="644" alt="image" src="https://user-images.githubusercontent.com/86896491/166299621-7802de1f-cdec-4552-bf4f-0a3ff37837be.png">
 <img width="938" alt="image" src="https://user-images.githubusercontent.com/86896491/166300736-a539f093-095e-45d7-8fa7-b3293a14f21f.png">
+
+##Subiendo la API a Heroku
+Para levantar la API en heroku se requiere modificar el POM, en este repositorio ya esta agregado los plugins necesarios.
+_**Muy importante es una ves que creamos nuestra API en heroku es configurar el time out desde el siguiente link https://tools.heroku.support/limits/boot_timeout , y para este caso se hacia deploy con el siguiente comando heroku deploy:jar target/portfoliojwtandjpa-0.0.1-SNAPSHOT.jar --app dry-escarpment-76622**_
+
+
 
 Una vez hecho esto ya podemos seguir trabajando desde el Front en Angular.
