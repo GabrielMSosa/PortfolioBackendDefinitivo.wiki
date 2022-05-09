@@ -55,7 +55,7 @@ Para poder implementar la API para que pueda ser accedido de nuestro front de fi
 
 ```
 
-en la primer linea donde dice origins= agregar el link que no genera firebase para levantar el host para este caso es https://portfolio2-a6e86.web.app/.
+en la primer linea donde dice origins= agregar el link que nos genera firebase para levantar el host para este caso es **https://portfolio2-a6e86.web.app/**.
 
 
 Una vez hecho esto ya podemos seguir trabajando desde el Front en Angular.
