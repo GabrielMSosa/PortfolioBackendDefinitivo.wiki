@@ -38,3 +38,9 @@ En la siguiente figura podemos ver el UML de nuestras clases que forman la API, 
 
 
 
+### Seguridad en nuestra API
+La implementacion de la seguridad se realiza con JWT con un algoritmo HS512 los paquetes involucrados para la implementacion de la seguridad dicen JWT.
+Como se muestra en la figura de abajo.
+<img width="301" alt="image" src="https://user-images.githubusercontent.com/86896491/168446556-d4fb70f6-43d2-4fe0-b263-9dabcc147956.png">
+
+
