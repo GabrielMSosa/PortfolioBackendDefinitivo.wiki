@@ -1,3 +1,3 @@
-En la realizacion del backend con el framework Spring Boot se pudo verificar e implemtar varias funcionalidades y como trabajar en POO y tambien como implentar en MVC nuestra api, tambien se pudo verificar e implementar nuestra api en la nube en este caso en heroku. 
+En la realizacion del backend con el framework Spring Boot se pudo verificar e implemtar varias funcionalidades ademas de como trabajar en POO y tambien como implentar en MVC nuestra api.Por otro lado se pudo verificar e implementar nuestra api en la nube en este caso en heroku y  como se hace deploys. 
 Tambien se pudo implementar la conexion a nuestra base de datos tambien implementada en la nube en este caso en clever cloud.
 Por otro lado tambien se pudo implementar un nivel de proteccion con JWT de nuestra API. 
