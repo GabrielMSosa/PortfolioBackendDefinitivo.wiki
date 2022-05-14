@@ -1,0 +1,2 @@
+En la realizacion del backend con el framework Spring Boot se pudo verificar e implemtar varias funcionalidades y como trabajar en POO y tambien como implentar en MVC nuestra api, tambien se pudo verificar e implementar nuestra api en la nube en este caso en heroku. 
+Por otro lado tambien se pudo implementar un nivel de proteccion con JWT de nuestra API. 
