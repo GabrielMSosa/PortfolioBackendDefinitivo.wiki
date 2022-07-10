@@ -54,7 +54,9 @@ spring.jpa.hibernate.ddl-auto=update
 
 #------------------Security Specific Properties-------
 app.secret.key=J@!gt*K
-app.jwt.header=Authorization```
+app.jwt.header=Authorization
+
+```
 
 
 2. La base de datos debe estar vacía y se va a crear sola la tabla según el repositorio que se hizo en el [modulo 4](https://github.com/GabrielMSosa/modulo4SQL) que se puede observar en el EDR. Esto hacemos con las anotaciones @oneToOne u @oneToMany
