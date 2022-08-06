@@ -61,3 +61,9 @@ en la primer linea donde dice origins= agregar el link que nos genera firebase p
 
 
 Una vez hecho esto ya podemos seguir trabajando desde el Front en Angular.
+
+
+
+## Swagger-UI
+
+Para acceder a la documentacion de nuestra api podemos acceder al siguiente link [https://dry-escarpment-76622.herokuapp.com/swagger-ui.html#](https://dry-escarpment-76622.herokuapp.com/swagger-ui.html#) en el cual primero debemos acceder a la opcion _user-controller_ luego vamos al POST de `user/loginuser` y agregamos las credenciales que para este caso es "admin" para el user y el password. una vez que ejecutamos el post obtenemos el token y este valor usamos para las demas pruebas del resto de los endpoints.
